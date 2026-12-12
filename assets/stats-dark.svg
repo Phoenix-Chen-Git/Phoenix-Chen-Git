@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" width="1200" height="172" role="img" aria-label="GitHub Overview for Phoenix-Chen-Git">
+  <defs>
+    <clipPath id="barClip"><rect x="0" y="0" width="540" height="10" rx="5"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="171" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Left: GitHub Stats -->
+  <g transform="translate(28, 24)">
+    <text x="0" y="16" class="sans" font-size="14.5" font-weight="700" fill="#e6edf3">GitHub Overview</text>
+    <text x="524" y="16" text-anchor="end" class="mono" font-size="11.5" fill="#8b949e">auto-synced 2026-12-12</text>
+    <g transform="translate(0, 36)"><g transform="translate(0, 0)">
+      <rect x="0" y="0" width="122" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="30" class="sans" font-size="23" font-weight="750" fill="#60a5fa">18</text>
+      <text x="15" y="50" class="sans" font-size="12" fill="#8b949e">Public Repos</text>
+    </g><g transform="translate(134, 0)">
+      <rect x="0" y="0" width="122" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="30" class="sans" font-size="23" font-weight="750" fill="#60a5fa">32</text>
+      <text x="15" y="50" class="sans" font-size="12" fill="#8b949e">Total Stars</text>
+    </g><g transform="translate(268, 0)">
+      <rect x="0" y="0" width="122" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="30" class="sans" font-size="23" font-weight="750" fill="#60a5fa">5</text>
+      <text x="15" y="50" class="sans" font-size="12" fill="#8b949e">Total Forks</text>
+    </g><g transform="translate(402, 0)">
+      <rect x="0" y="0" width="122" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="30" class="sans" font-size="23" font-weight="750" fill="#60a5fa">7</text>
+      <text x="15" y="50" class="sans" font-size="12" fill="#8b949e">Followers</text>
+    </g></g>
+  </g>
+
+  <!-- Divider -->
+  <line x1="592" y1="20" x2="592" y2="152" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Right: Top Languages -->
+  <g transform="translate(626, 24)">
+    <text x="0" y="16" class="sans" font-size="14.5" font-weight="700" fill="#e6edf3">Top Public Languages</text>
+    <text x="540" y="16" text-anchor="end" class="mono" font-size="11.5" fill="#8b949e">18 public repos</text>
+    <g transform="translate(0, 38)" clip-path="url(#barClip)">
+      <rect x="0" y="0" width="540" height="10" fill="#161b22"/>
+      <rect x="0" y="0" width="270" height="10" fill="#3572A5"/><rect x="270" y="0" width="77" height="10" fill="#DA5B0B"/><rect x="347" y="0" width="77" height="10" fill="#f1e05a"/><rect x="424" y="0" width="39" height="10" fill="#3178c6"/><rect x="463" y="0" width="39" height="10" fill="#89e051"/><rect x="502" y="0" width="39" height="10" fill="#198CE7"/>
+    </g>
+    <g transform="translate(0, 68)"><g transform="translate(0, 0)">
+      <circle cx="5" cy="5" r="4.5" fill="#3572A5"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#e6edf3">Python <tspan fill="#8b949e">50%</tspan></text>
+    </g><g transform="translate(184, 0)">
+      <circle cx="5" cy="5" r="4.5" fill="#DA5B0B"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#e6edf3">Jupyter Notebook <tspan fill="#8b949e">14%</tspan></text>
+    </g><g transform="translate(368, 0)">
+      <circle cx="5" cy="5" r="4.5" fill="#f1e05a"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#e6edf3">JavaScript <tspan fill="#8b949e">14%</tspan></text>
+    </g><g transform="translate(0, 24)">
+      <circle cx="5" cy="5" r="4.5" fill="#3178c6"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#e6edf3">TypeScript <tspan fill="#8b949e">7%</tspan></text>
+    </g><g transform="translate(184, 24)">
+      <circle cx="5" cy="5" r="4.5" fill="#89e051"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#e6edf3">Shell <tspan fill="#8b949e">7%</tspan></text>
+    </g><g transform="translate(368, 24)">
+      <circle cx="5" cy="5" r="4.5" fill="#198CE7"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#e6edf3">R <tspan fill="#8b949e">7%</tspan></text>
+    </g></g>
+  </g>
+</svg>
