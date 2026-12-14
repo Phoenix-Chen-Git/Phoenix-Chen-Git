@@ -11,7 +11,7 @@
   <!-- Left: GitHub Stats -->
   <g transform="translate(28, 24)">
     <text x="0" y="16" class="sans" font-size="14.5" font-weight="700" fill="#1f2328">GitHub Overview</text>
-    <text x="524" y="16" text-anchor="end" class="mono" font-size="11.5" fill="#57606a">auto-synced 2026-12-13</text>
+    <text x="524" y="16" text-anchor="end" class="mono" font-size="11.5" fill="#57606a">auto-synced 2026-12-14</text>
     <g transform="translate(0, 36)"><g transform="translate(0, 0)">
       <rect x="0" y="0" width="122" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
       <text x="15" y="30" class="sans" font-size="23" font-weight="750" fill="#2563eb">21</text>
@@ -40,20 +40,20 @@
     <text x="540" y="16" text-anchor="end" class="mono" font-size="11.5" fill="#57606a">21 public repos</text>
     <g transform="translate(0, 38)" clip-path="url(#barClip)">
       <rect x="0" y="0" width="540" height="10" fill="#f6f8fa"/>
-      <rect x="0" y="0" width="222" height="10" fill="#3572A5"/><rect x="222" y="0" width="127" height="10" fill="#f1e05a"/><rect x="349" y="0" width="64" height="10" fill="#DA5B0B"/><rect x="413" y="0" width="64" height="10" fill="#89e051"/><rect x="477" y="0" width="32" height="10" fill="#3178c6"/><rect x="509" y="0" width="32" height="10" fill="#198CE7"/>
+      <rect x="0" y="0" width="222" height="10" fill="#3572A5"/><rect x="222" y="0" width="95" height="10" fill="#f1e05a"/><rect x="317" y="0" width="95" height="10" fill="#89e051"/><rect x="412" y="0" width="64" height="10" fill="#DA5B0B"/><rect x="476" y="0" width="32" height="10" fill="#3178c6"/><rect x="508" y="0" width="32" height="10" fill="#198CE7"/>
     </g>
     <g transform="translate(0, 68)"><g transform="translate(0, 0)">
       <circle cx="5" cy="5" r="4.5" fill="#3572A5"/>
       <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">Python <tspan fill="#57606a">41%</tspan></text>
     </g><g transform="translate(184, 0)">
       <circle cx="5" cy="5" r="4.5" fill="#f1e05a"/>
-      <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">JavaScript <tspan fill="#57606a">24%</tspan></text>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">JavaScript <tspan fill="#57606a">18%</tspan></text>
     </g><g transform="translate(368, 0)">
+      <circle cx="5" cy="5" r="4.5" fill="#89e051"/>
+      <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">Shell <tspan fill="#57606a">18%</tspan></text>
+    </g><g transform="translate(0, 24)">
       <circle cx="5" cy="5" r="4.5" fill="#DA5B0B"/>
       <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">Jupyter Notebook <tspan fill="#57606a">12%</tspan></text>
-    </g><g transform="translate(0, 24)">
-      <circle cx="5" cy="5" r="4.5" fill="#89e051"/>
-      <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">Shell <tspan fill="#57606a">12%</tspan></text>
     </g><g transform="translate(184, 24)">
       <circle cx="5" cy="5" r="4.5" fill="#3178c6"/>
       <text x="16" y="9" class="sans" font-size="12.5" fill="#1f2328">TypeScript <tspan fill="#57606a">6%</tspan></text>
